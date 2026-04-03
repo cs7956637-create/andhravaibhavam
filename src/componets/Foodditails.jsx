@@ -8,7 +8,7 @@ const Foodditails = () => {
   return (
     <div>
         <div className='mt-9'>
-            <img src={data.image} className='h-[400px] w-full'/>
+            <img src={data.image} className='md:w-[420px] m-auto h-[200px]'/>
            <div className='text-center font-bold '> 
             <h1 className='uppercase'>name:  {data.name}</h1>
             <p>description:  {data.description}</p>

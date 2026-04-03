@@ -11,12 +11,12 @@ const Food = () => {
           <div>
             <h1 className='text-center font-bold m-2 text-3xl uppercase'>  famous foods </h1>
             
-            <div  className=' justify-evenly font-medium grid grid-cols-3 p-3 m-5  text-black ' >
+            <div  className=' justify-evenly font-medium grid grid-cols-3 p-3 m-5  text-black  sm:grid sm:grid-cols-1' >
                  {
                   food.map((item)=>(
-                   <div key={item.id} className='font-bold'>
+                   <div key={item.id} className='font-bold '>
                      <div className=' flex justify-center rounded-md  '>
-                 <img src={item.image} alt=""  className=' w-[120px] rounded-md  h-[120px] items-center '/>
+                 <img src={item.image} alt=""  className=' w-[120px] rounded-md sm:flex sm:gap-2 h-[120px] items-center '/>
             
                   </div >
                         <h1 className='text-center'>{item.name}</h1>

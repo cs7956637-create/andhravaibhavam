@@ -12,6 +12,8 @@ import Copiright from './componets/Copiright'
 import PlacesDtails from './componets/PlacesDtails'
 
 
+
+
 const App = () => {
     const router=createBrowserRouter([
       {
@@ -30,6 +32,7 @@ const App = () => {
        {
         path:"/aboute",
         element:<div>
+        
           <Navbar/>
           <About/>
            <Copiright/>

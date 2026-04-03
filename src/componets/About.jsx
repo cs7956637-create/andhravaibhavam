@@ -25,20 +25,33 @@ const About = () => {
       title: "974km Coastline",
       description: "Boasting the second-longest coastline in India, featuring pristine beaches like Rishikonda and the port city of Vizag.",
       icon: "🌊"
-    }
+    },
+    {
+    title: "Birthplace of Kuchipudi",
+    description: "The state is the cradle of Kuchipudi, one of India's eight classical dances, known for its graceful footwork and dramatic storytelling.",
+    icon: "💃"
+  },
+  {
+    title: "Artisanal Legacy",
+    description: "Home to the world-famous Kondapalli wooden toys and the intricate 'Kalamkari' hand-painted textiles from Srikalahasthi.",
+    icon: "🎨"
+  },
+  {
+    title: "Grandeur of the Ghats",
+    description: "Explore the misty Araku Valley and the ancient Borra Caves, home to million-year-old stalactite and stalagmite formations.",
+    icon: "⛰️"
+  },
+  {
+    title: "The GI Sweetheart",
+    description: "Taste the 'Atreyapuram Pootharekulu', a paper-thin sugar-coated wafer sweet that holds a prestigious Geographical Indication tag.",
+    icon: "🍯"
+  }
+
   ];
 
   return (
-    <div className="bg-orange-50 min-h-screen font-sans" >
-      {/* Hero Section */}
+    <div className="" >
      
-      <section className="relative  mt-7 bg-no-repeat bg-cover bg-[50%]  py-20 px-6 text-center text-orange-500 "   >
-        <div className="max-w-4xl mx-auto">
-          <h1 className="text-4xl md:text-6xl font-bold mb-4">Discover Andhra Pradesh</h1>
-           <p className="text-xl w-fill bg-blue-700 text-white">Where Tradition Meets Tomorrow</p>
-        </div>
-      </section>
-
       {/* Main Content */}
       <section className="max-w-6xl mx-auto py-16 px-6">
         <div className="grid md:grid-cols-2 gap-12 items-center mb-20">
@@ -63,7 +76,7 @@ const About = () => {
         {/* Highlight Cards */}
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {highlights.map((item, index) => (
-            <div key={index} className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border-t-4 border-orange-500">
+            <div key={index} className="bg-white p-8 rounded-2xl shadow-sm hover:border-blue-500 hover:shadow-md transition-shadow border-t-4">
               <div className="text-4xl mb-4">{item.icon}</div>
               <h3 className="text-xl font-semibold text-gray-800 mb-2">{item.title}</h3>
               <p className="text-gray-600 text-sm leading-relaxed">{item.description}</p>
@@ -72,13 +85,7 @@ const About = () => {
         </div>
       </section>
 
-      {/* Call to Action */}
-      <section className="bg-gray-900 py-12 px-6 text-center text-white">
-        <h2 className="text-2xl font-semibold mb-4">Explore the Beauty of the East Coast</h2>
-        <button className="bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-8 rounded-full transition-colors">
-          View Gallery
-        </button>
-      </section>
+     
     </div>
     
 
